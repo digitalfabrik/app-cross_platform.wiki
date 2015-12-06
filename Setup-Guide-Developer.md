@@ -3,6 +3,7 @@ The following tools are used:
 * Visual Studio 2015
    * Android SDK v6.0 (API Level 23)
 * ReSharper (optional)
+* Strongly suggested - https://github.com/MobileEssentials/FormsPlayer
 
 For getting the project running it should be enough to import the .sln-file. All dependencies will be downloaded automatically.
 
